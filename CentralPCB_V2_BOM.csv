@@ -1,0 +1,5 @@
+Reference Designators;Quantity;Description;Package;Value;Manufacturer;Manufacturer Part Number;Vendor;Vendor Part Number;Top/Bottom;
+;1;Board;Board;;;;;;;
+J1, J2;2;CONN HEADER R/A 5POS 2.5MM;S5B-EH(LF)(SN);S5B-EH(LF)(SN);JST Sales America Inc.;S5B-EH(LF)(SN);;;Top;
+U1;1;Check availability;MODULE_DEVKIT_V1_ESP32-WROOM-32;DEVKIT_V1_ESP32-WROOM-32;;;;;Bottom;
+U2, U3, U4;3;Nexperia Dual Supply Translating Transceiver;VSSOP_8PIN;74LVC2T45;;;;;Top;
